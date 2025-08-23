@@ -1,4 +1,4 @@
-💈 Barber Shop Appointment Booking System
+💈 Barber Shop Appointment Booking System[Deadline 31 August]
 
 A full-stack web application for managing barber shop appointments. Customers can easily book slots, barbers can manage schedules, and admins can monitor the entire system.
 
@@ -33,7 +33,7 @@ View analytics (peak hours, popular services, revenue)
 
 Control service pricing & slots
 
-🌟 Advanced Features (Optional)
+🌟 Advanced Features 
 
 Online payments (Stripe / Razorpay)
 
