@@ -49,7 +49,12 @@ Dark mode UI
 
 
 Tech stack:
+
 frontend:kavya[input]
+
+
 backend: flask framework 
+
 databases::
+
 payment integration:
