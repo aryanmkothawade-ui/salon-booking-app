@@ -5,7 +5,7 @@ A full-stack web application for managing barber shop appointments. Customers ca
 🚀 Features
 👤 For Customers
 
-Signup / Login (JWT or OAuth)
+Signup / Login (JWT or session)
 
 Browse barbers & services
 
