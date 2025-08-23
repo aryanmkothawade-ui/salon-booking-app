@@ -46,3 +46,10 @@ Push notifications
 QR code check-in
 
 Dark mode UI
+
+
+Tech stack:
+frontend:kavya[input]
+backend: flask framework 
+databases::
+payment integration:
